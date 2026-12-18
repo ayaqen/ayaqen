@@ -26,7 +26,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ayaqen/recall-lab"><strong>Recall Lab</strong></a><br>
+  <a href="https://github.com/ayaqen/recall-Lab"><strong>Recall Lab</strong></a><br>
   How I study: course notes in, retrieval practice out, with spaced repetition picking what I review each day.
 </p>
 
