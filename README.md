@@ -26,8 +26,15 @@
 </p>
 
 <p align="center">
-  <a href="./AI_SAAS_PRODUCTION_CHECKLIST.md"><strong>AI SaaS Production Readiness Checklist</strong></a><br>
-  A practical checklist for taking an AI product from demo to production.
+  <a href="https://github.com/ayaqen/recall-Lab"><strong>Recall Lab</strong></a><br>
+  How I study: course notes in, retrieval practice out, with spaced repetition picking what I review each day.
+</p>
+
+<p align="center">
+  More work:
+  <a href="https://github.com/ayaqen/coursera-ux-case-study">Coursera UX research case study</a>,
+  <a href="https://github.com/ayaqen/ai-systems-skills">AI Systems Skills</a>,
+  <a href="https://github.com/ayaqen/quotaweave">QuotaWeave</a>
 </p>
 
 <p align="center">Ship beats different.</p>
